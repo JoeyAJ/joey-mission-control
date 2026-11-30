@@ -1014,7 +1014,7 @@
         "memory",
         "readme"
       ],
-      "desiredOutcome": "讓南洋產品在瀏覽器中展示、概念配置並輸出圖片。",
+      "desiredOutcome": "讓河岸工程產品在瀏覽器中展示、概念配置並輸出圖片。",
       "successDefinition": null,
       "humanCurrentStage": "互動展示原型已上線，正式產品資料與完整驗收待確認。",
       "humanNextStep": "讓產品與場景資料成為可重用、可保存的配置。",
@@ -1028,7 +1028,7 @@
           {
             "id": "namyoung_web3d-showcase",
             "title": "產品與場景展示",
-            "humanDescription": "在瀏覽器中呈現 Mesh Block、Stone Box 與工程場景。",
+            "humanDescription": "在瀏覽器中呈現河岸工程產品與工程場景。",
             "status": "AWAITING_ACCEPTANCE",
             "weight": 1,
             "weightState": "PROPOSED",
@@ -1043,7 +1043,7 @@
               {
                 "id": "namyoung_web3d-showcase-capability",
                 "title": "產品與場景展示",
-                "humanDescription": "在瀏覽器中呈現 Mesh Block、Stone Box 與工程場景。",
+                "humanDescription": "在瀏覽器中呈現河岸工程產品與工程場景。",
                 "status": "AWAITING_ACCEPTANCE",
                 "weight": 1,
                 "evidenceRefs": [
@@ -1425,7 +1425,7 @@
           {
             "id": "joey_asset_system-recovery",
             "title": "保留原始案例",
-            "humanDescription": "保留南洋原型與來源，作為後續整理的基礎。",
+            "humanDescription": "保留河岸 3D 原型與來源，作為後續整理的基礎。",
             "status": "AWAITING_ACCEPTANCE",
             "weight": 1,
             "weightState": "PROPOSED",
@@ -1440,7 +1440,7 @@
               {
                 "id": "joey_asset_system-recovery-capability",
                 "title": "保留原始案例",
-                "humanDescription": "保留南洋原型與來源，作為後續整理的基礎。",
+                "humanDescription": "保留河岸 3D 原型與來源，作為後續整理的基礎。",
                 "status": "AWAITING_ACCEPTANCE",
                 "weight": 1,
                 "evidenceRefs": [

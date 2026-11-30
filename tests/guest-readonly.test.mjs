@@ -71,3 +71,15 @@ test('guest sees one small Owner sign-in link; the existing login panel is revea
  const owned=renderControlTower({doc:fakeDoc(),...demoTower(now),now,guest:false,signedIn:true,storage:mem(),onView:noop,...owner,account});
  assert.equal(all(owned).filter(n=>n.dataset?.ownerLoginLink==='true').length,0);assert.notEqual(find(owned,'tower-account')[0].hidden,true);
 });
+
+test('guest responses withhold the 3D client name but keep project ids and URLs', () => {
+ const out=guestSafe({id:'NAMYOUNG_WEB3D',name:'Namyoung Web3D',url:'https://namyoung-web3d.vercel.app/',note:'Recovered Namyoung Asset Lab as CASE_001_NAMYOUNG; 남영산업 Mesh Block; 南洋的產品'});
+ assert.equal(out.id,'NAMYOUNG_WEB3D');
+ assert.equal(out.name,'Riverbank 3D Showcase');
+ assert.equal(out.url,'https://namyoung-web3d.vercel.app/');
+ assert.ok(out.note.includes('CASE_001_NAMYOUNG'));
+ assert.doesNotMatch(out.note,/Namyoung |남영|南洋|Mesh Block/);
+ const ids=productionResponse('GET',new URL('https://f/api/index?route=projects')).body.map(p=>p.project_id);
+ const routes=['state','projects','handoffs','stage-changes','public-cases',...ids.flatMap(id=>['projects/'+id,'projects/'+id+'/manifest','projects/'+id+'/activity','projects/'+id+'/project-state'])];
+ for(const r of routes){const body=JSON.stringify(productionResponse('GET',new URL('https://f/api/index?route='+r)).body);assert.doesNotMatch(body,/Namyoung(?![_A-Za-z0-9-])|남영|南洋|南榮|Mesh Block/,r);}
+});

@@ -47,9 +47,9 @@
       "nextFingerprint": "99e26d97a65c97d3c134d4a4a5a7d401bfd7cfc5d53c4ec07822975212ef913c",
       "stageFingerprint": "835ca188efb2ca75c37a1e4007b4f5250deb19d6b8caf7270a4d0f2e856ae172",
       "purpose": {
-        "zh-TW": "讓使用者在瀏覽器展示南洋的 Mesh Block 與 Stone Box，配置概念場景並匯出圖片；用途是展示與配置驗證。",
-        "en": "Present Namyoung Mesh Block and Stone Box in a browser, configure conceptual scenes and export images.",
-        "ko": "브라우저에서 남영 Mesh Block과 Stone Box를 보여 주고 개념 배치를 구성해 이미지를 내보냅니다."
+        "zh-TW": "讓使用者在瀏覽器展示河岸工程產品，配置概念場景並匯出圖片；用途是展示與配置驗證。",
+        "en": "Present riverbank construction products in a browser, configure conceptual scenes and export images.",
+        "ko": "브라우저에서 하천 공사 제품을 보여 주고 개념 배치를 구성해 이미지를 내보냅니다."
       },
       "stage": {
         "zh-TW": "互動展示原型已上線；正式工程用途仍需確認產品與圖面依據。",
