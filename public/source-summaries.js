@@ -31,7 +31,7 @@ export const REVIEWED_SUMMARIES={
   "Cutting, stagger, setback and construction rules are unverified and block formal quantity/engineering claims.": "sourceSummary.s28",
   "The no-write constraint prevented rerunning tests/build, asset restoration and Blender generation in this pass.": "sourceSummary.s29",
   "Current architecture lacks schema, persistence, version migration and stable generation identity needed for round-trip/tool handoff.": "sourceSummary.s30",
-  "First verified asset: Mesh Block or Stone Box; what exact official name/SKU and PDF/DWG page/drawing governs it?": "sourceSummary.s31",
+  "First verified asset: one of the two products; what exact official name/SKU and PDF/DWG page/drawing governs it?": "sourceSummary.s31",
   "Should the current PoC keep user scaling, and must verified assets be locked to rigid scale?": "sourceSummary.s32",
   "Is boundary cutting conceptual preview only, formally allowed, or disabled for verified assets?": "sourceSummary.s33",
   "Should Auto Fill preserve manually placed products/foundations or replace all builder items?": "sourceSummary.s34",

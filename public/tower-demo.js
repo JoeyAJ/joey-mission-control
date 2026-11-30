@@ -8,7 +8,7 @@ export function demoTower(now=Date.now()){
  const projects=[
   {id:'DEMO_A',name:'NexAeon 官網',status:'Active',version:'0.6',siteUrl:'https://example.com/'},
   {id:'DEMO_B',name:'Woosong Buddy',status:'Active',version:'1.2'},
-  {id:'DEMO_C',name:'Namyoung Web3D',status:'Paused',version:'0.4'},
+  {id:'DEMO_C',name:'Riverbank 3D Showcase',status:'Paused',version:'0.4'},
   {id:'DEMO_D',name:'AI 招生助理',status:'Idea'},
   {id:'DEMO_E',name:'Joey Asset System',status:'Active',version:'0.15'},
   {id:'DEMO_F',name:'Mission Control',status:'Active',version:'0.3'},

@@ -35,10 +35,14 @@ const projectManifest=p=>{const m=manifest(p,{handoff:snapshot.handoffs.byEntity
 // Public (unauthenticated) responses never carry repository remotes or branch names (verified commit receipts stay public by contract).
 const GUEST_WITHHELD_KEYS=new Set(['origin','upstream','observationFingerprint','branch']);
 const REPO_PATTERN=/git@github\.com:[^\s"'`)]+|https?:\/\/github\.com\/[^\s"'`)]+/g;
+// Joey decided (2026-11-30) that the 3D case's client must not be named publicly.
+// Display text only: project IDs, keys and URLs are left untouched.
+const CLIENT_NAME_REPLACEMENTS=[[/Namyoung Web3D/g,'Riverbank 3D Showcase'],[/Namyoung(?![_A-Za-z0-9-])/g,'client'],[/남영산업|남영(?=\s|$|[^가-힣])/g,'고객사'],[/南榮產業|南榮|南洋/g,'客戶'],[/탄탄매쉬블록/g,'돌망태 블록'],[/Mesh Block/g,'Gabion Block']];
+export function withholdClientName(text){return CLIENT_NAME_REPLACEMENTS.reduce((t,[re,to])=>t.replace(re,to),text);}
 export function guestSafe(value,key=null){
  if(Array.isArray(value))return value.map(v=>guestSafe(v));
  if(value&&typeof value==='object'){const out={};for(const [k,v] of Object.entries(value))out[k]=GUEST_WITHHELD_KEYS.has(k)&&v!=null?'[withheld]':guestSafe(v,k);return out;}
- if(typeof value==='string')return value.replace(REPO_PATTERN,'[repository withheld]');
+ if(typeof value==='string')return withholdClientName(value.replace(REPO_PATTERN,'[repository withheld]'));
  return value;
 }
 export function productionResponse(method,url){const r=rawProductionResponse(method,url);return {...r,body:guestSafe(r.body)};}
