@@ -5,7 +5,7 @@ Status: In Development
 
 ## Recommended Next Step
 
-請 Joey 用手機到原公開網址驗收 v0.6.1（首頁「更多科系主題」7 個主題各試一個任務），再把 docs/professor-review.md 交給各學系教授確認數值；確認後把該主題 review.status 改成 approved。AI 輔助維持關閉，交給教授時再由 Joey 在 Vercel 設定。
+請 Joey 用手機到原公開網址驗收 v0.7.0（外觀切換、任一主題的「必懂理論」卡片、韓文用語），並看教學與評量指南；再把 docs/professor-review.md 交給各學系教授確認數值。AI 輔助維持關閉，交給教授時再由 Joey 在 Vercel 設定。
 
 ## Memo
 

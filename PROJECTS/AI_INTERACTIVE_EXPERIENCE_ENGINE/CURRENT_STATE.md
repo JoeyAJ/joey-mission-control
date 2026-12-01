@@ -4,7 +4,7 @@ Project: AI_INTERACTIVE_EXPERIENCE_ENGINE
 Status: In Development
 
 ```yaml
-version: v0.6.1
+version: v0.7.0
 current_agent: Claude Code
 agent_model: claude-opus-5-5
 as_of: 2026-12-01
@@ -13,10 +13,11 @@ public_url: https://ai-interactive-experience-engine.vercel.app
 
 ## Current Stage
 
-v0.5 interaction core accepted by Joey and live. v0.6.1 is live on the original site: the v0.6 learning framework (first-run guidance, same-screen step guides, predict-then-explain assessment with CSV records, culinary menu costing, AI assistant framework kept off) plus seven department topics built from public standards and listed on the home page: rail braking, rail DC power, nursing IV drip, adult CPR, elbow torque for physical therapy, fire evacuation and baker's percentage. Each carries a faculty-check badge; a per-major list of points for professors is in docs/professor-review.md. Build continues with Joey review next; student efficacy is unmeasured.
+v0.5 interaction core accepted by Joey and live. v0.7.0 is live on the original site: the JOEY Personal AI Lab brand from SLIP (Infinity Eye mark, blue-to-violet gradient, follow-system/light/dark switch, glass surfaces, showcase hero), redrawn department scenes, and a key-theory layer: every topic marks must-know and go-further ideas with a formula and one thinking question, the card linked to the learner's last change comes first, and opened hints enter the learning record. Korean and Chinese wording rewritten natively. A teaching and assessment guide (five-step lesson, 0–2 explanation rubric, per-topic theory) is a Claude Doc. Build continues with Joey review next; student efficacy is unmeasured.
 
 ## Work log
 
+- 2026-12-01T13:15:00+09:00 | Claude Code | completed | v0.7.0 品牌與必懂理論：套用 SLIP 的 JOEY 品牌（標誌、漸層、跟隨系統／淺色／深色、玻璃質感、產品首頁）、7 個專業場景重繪、每個主題標出必懂／延伸理論並附思考題、韓文與中文改成母語用語、教學與評量指南文件；PR #53 已合併上線，302 tests，Joey 待驗收。
 - 2026-12-01T12:40:00+09:00 | Claude Code | completed | v0.6.1 科系主題：依公開標準新增鐵道煞車、鐵道直流供電、成人 CPR、物理治療手肘力矩、烘焙百分比五個主題；首頁「更多科系主題」列出全部 7 個並標示「依公開標準・待教授確認」；新增待教授確認清單；PR #51 已合併上線，298 tests，Joey 待驗收。
 - 2026-12-01T11:55:00+09:00 | Claude Code | completed | v0.6 學習框架：首次使用引導、各主題同畫面＋步驟、先預測再說明的評量與 CSV 學習紀錄、首頁改為餐飲菜單、領域包＋護理點滴／火災疏散兩個草稿主題（待教授審核）、AI 輔助框架（預設關閉）；PR #44–#49 已合併上線，282 tests，Joey 待驗收。
 
@@ -37,9 +38,10 @@ v0.5 interaction core accepted by Joey and live. v0.6.1 is live on the original 
 
 ## Latest delivery
 
-- Version: v0.6.1, Agent Claude Code, PR #51 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/51), on top of v0.6 PRs #44–#49
-- Main merge: ac373a036087399ad63c655e3f02fc53caa3dff4; Vercel status success on that SHA, original public alias.
-- 298 tests/typecheck/build. Local build browser check: home grid with 7 department cards and each new topic, desktop and 390 px phone, no horizontal scroll, no page errors.
+- Version: v0.7.0, Agent Claude Code, PR #53 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/53)
+- Main merge: 0947533c3094e8fef46a9af4327e2331d6c8dc0f; Vercel status success on that SHA, original public alias.
+- 302 tests/typecheck/build. Local build browser check: home light/dark/phone, all 7 department scenes in dark, key-theory cards in zh-TW and Korean, no page errors.
+- Teaching and assessment guide (Claude Doc): https://claude.ai/artifact/ByDdbfW1z5tAN8dhMmw2Az
 - Professor checklist: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/docs/professor-review.md
 - AI assistant route /api/assist stays disabled until Joey sets AIEE_AI_ENABLED, ANTHROPIC_API_KEY and AIEE_AI_PASSCODE in Vercel; no key added, no real API call made.
 - Handoff: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/HANDOFF.md
@@ -47,6 +49,7 @@ v0.5 interaction core accepted by Joey and live. v0.6.1 is live on the original 
 
 ## Version history
 
+- v0.7.0 · JOEY brand from SLIP, redrawn scenes, key-theory cards with thinking points, native zh-TW/ko/en wording, teaching and assessment guide — delivered 2026-12-01, Joey acceptance pending (PR #53)
 - v0.6.1 · Seven department topics from public standards on the home page with faculty-check badges, professor checklist — delivered 2026-12-01, Joey acceptance pending (PR #51)
 - v0.6 · Learning framework: first-run guide, same-screen tasks, assessment + CSV, culinary home entry, domain packs (2 drafts), AI framework off — delivered 2026-12-01, Joey acceptance pending (PR #44–#49)
 
