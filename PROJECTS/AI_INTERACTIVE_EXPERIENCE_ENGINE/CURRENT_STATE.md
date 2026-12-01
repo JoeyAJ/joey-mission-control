@@ -4,7 +4,7 @@ Project: AI_INTERACTIVE_EXPERIENCE_ENGINE
 Status: In Development
 
 ```yaml
-version: v0.6
+version: v0.6.1
 current_agent: Claude Code
 agent_model: claude-opus-5-5
 as_of: 2026-12-01
@@ -13,10 +13,11 @@ public_url: https://ai-interactive-experience-engine.vercel.app
 
 ## Current Stage
 
-v0.5 interaction core accepted by Joey and live. v0.6 learning framework is live on the original site: first-run guidance, rail and other topics on one screen with step guides, predict-then-explain assessment with CSV learning records, culinary menu costing on the home page, domain packs with two draft topics (nursing IV drip rate, fire evacuation) awaiting faculty review, and an AI assistant framework that stays off. Build continues with Joey review next; student efficacy is unmeasured.
+v0.5 interaction core accepted by Joey and live. v0.6.1 is live on the original site: the v0.6 learning framework (first-run guidance, same-screen step guides, predict-then-explain assessment with CSV records, culinary menu costing, AI assistant framework kept off) plus seven department topics built from public standards and listed on the home page: rail braking, rail DC power, nursing IV drip, adult CPR, elbow torque for physical therapy, fire evacuation and baker's percentage. Each carries a faculty-check badge; a per-major list of points for professors is in docs/professor-review.md. Build continues with Joey review next; student efficacy is unmeasured.
 
 ## Work log
 
+- 2026-12-01T12:40:00+09:00 | Claude Code | completed | v0.6.1 科系主題：依公開標準新增鐵道煞車、鐵道直流供電、成人 CPR、物理治療手肘力矩、烘焙百分比五個主題；首頁「更多科系主題」列出全部 7 個並標示「依公開標準・待教授確認」；新增待教授確認清單；PR #51 已合併上線，298 tests，Joey 待驗收。
 - 2026-12-01T11:55:00+09:00 | Claude Code | completed | v0.6 學習框架：首次使用引導、各主題同畫面＋步驟、先預測再說明的評量與 CSV 學習紀錄、首頁改為餐飲菜單、領域包＋護理點滴／火災疏散兩個草稿主題（待教授審核）、AI 輔助框架（預設關閉）；PR #44–#49 已合併上線，282 tests，Joey 待驗收。
 
 - 2026-11-18T12:35:16+09:00 | Codex | completed | v0.5.2 依太陽能標準優化其餘既有教學：住宅／商店／鐵道原創3D、流程前後比較、辨識與回退；259 tests、三語、保存分享及原站驗證通過；主記錄與handoff更新，Joey待驗收。
@@ -36,15 +37,17 @@ v0.5 interaction core accepted by Joey and live. v0.6 learning framework is live
 
 ## Latest delivery
 
-- Version: v0.6, Agent Claude Code, stacked PRs #44–#49 merged in order (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/49)
-- Main merge: f5c0e673efb64ca183936b36ca7179f7a75d5b01; Vercel production status success on that SHA, original public alias.
-- 282 tests/typecheck/build. Local production-build browser journeys: rail stepper + mission, menu task, smart home task, nursing and fire drafts, desktop and 390 px phone.
-- AI assistant route /api/assist answers disabled until Joey sets AIEE_AI_ENABLED, ANTHROPIC_API_KEY and AIEE_AI_PASSCODE in Vercel; no key added, no real API call made.
+- Version: v0.6.1, Agent Claude Code, PR #51 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/51), on top of v0.6 PRs #44–#49
+- Main merge: ac373a036087399ad63c655e3f02fc53caa3dff4; Vercel status success on that SHA, original public alias.
+- 298 tests/typecheck/build. Local build browser check: home grid with 7 department cards and each new topic, desktop and 390 px phone, no horizontal scroll, no page errors.
+- Professor checklist: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/docs/professor-review.md
+- AI assistant route /api/assist stays disabled until Joey sets AIEE_AI_ENABLED, ANTHROPIC_API_KEY and AIEE_AI_PASSCODE in Vercel; no key added, no real API call made.
 - Handoff: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/HANDOFF.md
-- Student learning outcomes NOT_RUN. Joey acceptance PENDING. Draft packs need faculty review.
+- Student learning outcomes NOT_RUN. Joey acceptance PENDING. All 7 department topics need faculty confirmation.
 
 ## Version history
 
+- v0.6.1 · Seven department topics from public standards on the home page with faculty-check badges, professor checklist — delivered 2026-12-01, Joey acceptance pending (PR #51)
 - v0.6 · Learning framework: first-run guide, same-screen tasks, assessment + CSV, culinary home entry, domain packs (2 drafts), AI framework off — delivered 2026-12-01, Joey acceptance pending (PR #44–#49)
 
 - v0.5.2 · Existing-topic shared anatomy / causal comparisons — delivered 2026-11-18, Joey acceptance pending (PR #42 / #43)
