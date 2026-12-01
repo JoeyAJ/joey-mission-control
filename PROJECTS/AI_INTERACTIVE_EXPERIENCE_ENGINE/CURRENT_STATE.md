@@ -4,18 +4,20 @@ Project: AI_INTERACTIVE_EXPERIENCE_ENGINE
 Status: In Development
 
 ```yaml
-version: v0.5.2
-current_agent: Codex
-agent_model: not-recorded
-as_of: 2026-11-18
+version: v0.6
+current_agent: Claude Code
+agent_model: claude-opus-5-5
+as_of: 2026-12-01
 public_url: https://ai-interactive-experience-engine.vercel.app
 ```
 
 ## Current Stage
 
-v0.5 interaction core accepted by Joey and live. v0.5.2 extends the solar development method to existing home, business, culinary and railway lessons: 13 original anatomy assets, 19 views, shared recognition/viewer and causal baseline comparisons. Build continues with Joey review next; student efficacy is unmeasured. AI remains off.
+v0.5 interaction core accepted by Joey and live. v0.6 learning framework is live on the original site: first-run guidance, rail and other topics on one screen with step guides, predict-then-explain assessment with CSV learning records, culinary menu costing on the home page, domain packs with two draft topics (nursing IV drip rate, fire evacuation) awaiting faculty review, and an AI assistant framework that stays off. Build continues with Joey review next; student efficacy is unmeasured.
 
 ## Work log
+
+- 2026-12-01T11:55:00+09:00 | Claude Code | completed | v0.6 學習框架：首次使用引導、各主題同畫面＋步驟、先預測再說明的評量與 CSV 學習紀錄、首頁改為餐飲菜單、領域包＋護理點滴／火災疏散兩個草稿主題（待教授審核）、AI 輔助框架（預設關閉）；PR #44–#49 已合併上線，282 tests，Joey 待驗收。
 
 - 2026-11-18T12:35:16+09:00 | Codex | completed | v0.5.2 依太陽能標準優化其餘既有教學：住宅／商店／鐵道原創3D、流程前後比較、辨識與回退；259 tests、三語、保存分享及原站驗證通過；主記錄與handoff更新，Joey待驗收。
 
@@ -34,17 +36,16 @@ v0.5 interaction core accepted by Joey and live. v0.5.2 extends the solar develo
 
 ## Latest delivery
 
-- Version: v0.5.2, Agent Codex, PR42 + camera-return fix PR43 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/43)
-- Application candidate: 66471d95dbae21eed9594bc0ae42a862ba926a17
-- Main merge: e377c9137723b990e9230958e4c442b0c60130c4
-- Production: dpl_GAPzgGtM59kU1F1bmNgUjPphUJC5, READY, same main SHA and original public alias.
-- 259 tests/typecheck/build; 13 model/spec/state core sources byte-identical. Actual home five entrances/depths, business five entrances, culinary, rail playback/mission, old solar save and Korean parameterized share passed; actual 320/1280 browser layouts. Public verification also passed on the original site.
-- Master record: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/docs/DEVELOPMENT_MASTER_RECORD.md
+- Version: v0.6, Agent Claude Code, stacked PRs #44–#49 merged in order (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/49)
+- Main merge: f5c0e673efb64ca183936b36ca7179f7a75d5b01; Vercel production status success on that SHA, original public alias.
+- 282 tests/typecheck/build. Local production-build browser journeys: rail stepper + mission, menu task, smart home task, nursing and fire drafts, desktop and 390 px phone.
+- AI assistant route /api/assist answers disabled until Joey sets AIEE_AI_ENABLED, ANTHROPIC_API_KEY and AIEE_AI_PASSCODE in Vercel; no key added, no real API call made.
 - Handoff: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/HANDOFF.md
-- MC run: engine-existing-anatomy-20261118, predecessor engine-solar-3d-ae-20261118; terminal result records exact checks and handoff commit.
-- Student learning outcomes / physical-phone FPS NOT_RUN. Joey acceptance PENDING. No new project, model API, credentials or backend changes.
+- Student learning outcomes NOT_RUN. Joey acceptance PENDING. Draft packs need faculty review.
 
 ## Version history
+
+- v0.6 · Learning framework: first-run guide, same-screen tasks, assessment + CSV, culinary home entry, domain packs (2 drafts), AI framework off — delivered 2026-12-01, Joey acceptance pending (PR #44–#49)
 
 - v0.5.2 · Existing-topic shared anatomy / causal comparisons — delivered 2026-11-18, Joey acceptance pending (PR #42 / #43)
 

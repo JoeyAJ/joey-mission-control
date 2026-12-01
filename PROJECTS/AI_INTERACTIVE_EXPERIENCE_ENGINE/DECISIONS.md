@@ -26,3 +26,4 @@ Entry SHA256: 3e337e5595d7db8f12a853ac7e81bc0d16520f3f96890ed610299833aec9c3d3
 Approval: Sentinel_18f336a6d41c81919379e9483fb7cca8
 
 The registration baseline above is historical. Development progress is synced here by the developing Agent after every accepted version (see the project repository HANDOFF.md, "Mission Control sync rule").
+- 2026-12-01 — Joey asked for the full framework (assessment, culinary home entry, AI framework, domain packs, same-screen layout) and to merge and publish it as v0.6. Business case moves to Other topics; nursing IV and fire evacuation are drafts until faculty review. Delivery is not acceptance; v0.6 acceptance pending.

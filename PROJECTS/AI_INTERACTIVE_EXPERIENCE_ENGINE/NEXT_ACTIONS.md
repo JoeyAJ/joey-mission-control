@@ -5,10 +5,11 @@ Status: In Development
 
 ## Recommended Next Step
 
-請 Joey 到原公開網址與 MC 驗收 v0.5.2：住宅各設備的構造與深入返回、經營流程／基準比較、鐵道轉向架／彈簧／阻尼器與播放；Handoff及資產開發主記錄已更新。259項測試通過；學生效果／實機FPS尚未測量，之後可依E試用方案實測，AI API維持延後。
+請 Joey 用手機到原公開網址驗收 v0.6（智慧家庭任務、鐵道四步驟、菜單任務、學習紀錄下載 CSV），並請護理系與消防相關系教授審核兩個草稿主題；AI 輔助維持關閉，交給教授時再由 Joey 在 Vercel 設定。
 
 ## Memo
 
+- 2026-12-01 — Joey asked to build the full learning framework, then to merge, publish to the public URL and update MC/Handoff (v0.6). AI assistant code is in but off; enabling still follows the 2026-10-15 decision.
 - 2026-11-18 — Joey explicitly authorized extending the solar logic/technology to all existing experiences, same-site publication and MC/Handoff/master-record updates; this supersedes the earlier solar-only increment. It does not authorize live/paid AI or a new project.
 
 - Claude API: Joey decided on 2026-10-15 to open the API key only when professors start formal use. Model already chosen: Claude Opus 5.5; AI features behind a passcode; the key is set by Joey in Vercel and never pasted in chat.
