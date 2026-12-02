@@ -5,10 +5,11 @@ Status: In Development
 
 ## Recommended Next Step
 
-請 Joey 在 Vercel 設定 AIEE_AI_ENABLED=true、OPENAI_API_KEY、AIEE_AI_PASSCODE 後重新部署，再到原公開網址驗收 v0.9.0：老師端「我的主題」按「從範例開始」發布一個主題並勾進班級，學生用班級代碼加入後在「你的班級主題」打開它；做任務並寫說明，回老師端「說明題」分頁試 AI 建議與評分、匯出成績。v0.8.3 的班級流程（前後測、掌握度、考卷）一併確認。再把 docs/professor-review.md 交給各學系教授確認數值。
+請 Joey 在 Vercel 設定 AIEE_AI_ENABLED=true、OPENAI_API_KEY、AIEE_AI_PASSCODE 後重新部署，再到原公開網址驗收 v0.9.0／v0.9.1：老師端「我的主題」按「從範例開始」發布一個主題並勾進班級，學生用班級代碼加入後在「你的班級主題」打開它；做任務並寫說明，回老師端「說明題」分頁看說明來源標記（自己寫／參考 AI／貼上）與 AI 內容，試 AI 建議與評分、匯出成績。v0.8.3 的班級流程（前後測、掌握度、考卷）一併確認。再把 docs/professor-review.md 交給各學系教授確認數值。
 
 ## Memo
 
+- 2026-12-02 — Joey asked that the teacher can tell a student's own explanation from AI-helped or pasted text; built and merged as v0.9.1 (PR #68) with Joey's OK.
 - 2026-12-01 — Joey: do not wait for professors; build the remaining majors from public standards and list what faculty should confirm later (v0.6.1, PR #51).
 - 2026-12-01 — Joey asked to build the full learning framework, then to merge, publish to the public URL and update MC/Handoff (v0.6). AI assistant code is in but off; enabling still follows the 2026-10-15 decision.
 - 2026-11-18 — Joey explicitly authorized extending the solar logic/technology to all existing experiences, same-site publication and MC/Handoff/master-record updates; this supersedes the earlier solar-only increment. It does not authorize live/paid AI or a new project.
