@@ -33,3 +33,5 @@ The registration baseline above is historical. Development progress is synced he
 - 2026-12-02 — Joey asked to put the teacher and student entries on one page; the home page now has one class entry with a student and a teacher side, /teach stays as a direct link (v0.8.1, PR #57).
 - 2026-12-02 — Joey asked for a cleaner home layout, an obvious place for students to receive exams, and draggable left/right panes; exams now show on the home page under the class line (v0.8.2, PR #59).
 - 2026-12-02 — Joey did not want the student/teacher entry in the middle of the home page; it moved to a top-right header button with a waiting-exam badge (v0.8.3, PR #61).
+- 2026-12-02 — After the pilot advice, Joey chose to build teacher/professor topic authoring and AI feedback on student explanations (teacher confirms); skipped Supabase Pro, multi-teacher classes and school sign-in (v0.9.0, PR #63).
+- 2026-12-02 — Joey chose to connect an OpenAI API key for the AI features; the routes accept OpenAI or Anthropic (v0.9.0).

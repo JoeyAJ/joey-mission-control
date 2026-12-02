@@ -4,7 +4,7 @@ Project: AI_INTERACTIVE_EXPERIENCE_ENGINE
 Status: In Development
 
 ```yaml
-version: v0.8.3
+version: v0.9.0
 current_agent: Claude Code
 agent_model: claude-opus-5-5
 as_of: 2026-12-02
@@ -13,10 +13,11 @@ public_url: https://ai-interactive-experience-engine.vercel.app
 
 ## Current Stage
 
-v0.5 interaction core accepted by Joey and live. v0.8.3 is live on the original site and adds a class layer on top of the v0.7.0 JOEY brand and key-theory cards: a question bank with a pre-quiz, a post-quiz and up to eight seeded number variants per question; class codes with a student-ID lock and cloud sync (Supabase project joey-classroom); a teacher side at /teach with a student list, a knowledge-point mastery map, a learning-gain report, a gradebook CSV export, class topic selection with a share link, and exams built from each student's weak points with formula grading. One class entry sits as a button at the top right of the header: students join with a class code and student ID, teachers sign in and open the teacher side; a badge counts waiting exams, which open from that menu with a start button, and the scene and side panel can be resized by dragging. No AI and no paid API are used. Build continues with Joey review next; student efficacy is unmeasured.
+v0.5 interaction core accepted by Joey and live. v0.9.0 is live on the original site and adds a class layer on top of the v0.7.0 JOEY brand and key-theory cards: a question bank with a pre-quiz, a post-quiz and up to eight seeded number variants per question; class codes with a student-ID lock and cloud sync (Supabase project joey-classroom); a teacher side at /teach with a student list, a knowledge-point mastery map, a learning-gain report, a gradebook CSV export, class topic selection with a share link, and exams built from each student's weak points with formula grading. One class entry sits as a button at the top right of the header: students join with a class code and student ID, teachers sign in and open the teacher side; a badge counts waiting exams, which open from that menu with a start button, and the scene and side panel can be resized by dragging. New in v0.9.0: teachers write their own topics on the teacher side (adjustable values, result formulas, one task, must-know concepts, formula-graded and choice questions) with live checks and a student preview, and publish them to a class; a class tab scores students' written explanations 0 to 2, with optional AI suggestions the teacher accepts. Joey chose to connect an OpenAI key; the AI routes accept OpenAI or Anthropic and stay off until Joey sets the switch and key in Vercel. Build continues with Joey review next; student efficacy is unmeasured.
 
 ## Work log
 
+- 2026-12-02T12:35:00+09:00 | Claude Code | completed | v0.9.0 老師自建主題與說明題評分：老師端「我的主題」可填數值、公式、任務、必懂觀念與題目並即時預覽，發布後勾進班級；班級新增「說明題」分頁，老師 0–2 分評分，AI 可先給建議、老師採用才算；AI 改成可接 OpenAI，等 Joey 在 Vercel 設定金鑰；PR #63 已合併上線，337 tests，Joey 待驗收。
 - 2026-12-02T11:22:00+09:00 | Claude Code | completed | v0.8.3 班級入口移到右上角：學生／老師入口改成頁首按鈕，點開選單加入班級或登入，待作答考卷以紅點數字提示並可從選單作答；PR #61 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T11:04:27+09:00 | Claude Code | completed | v0.8.2 首頁排版與考卷入口：加入班級後改成一行狀態列、待作答考卷顯示在首頁並可直接作答、左右視窗可拖拉調整寬度、主題卡片對齊；PR #59 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T10:40:52+09:00 | Claude Code | completed | v0.8.1 首頁共同入口：首頁一張卡片分「我是學生／我是老師」，學生輸入班級代碼與學號加入、老師登入後進老師端；PR #57 已合併上線，320 tests，Joey 待驗收。
@@ -42,17 +43,18 @@ v0.5 interaction core accepted by Joey and live. v0.8.3 is live on the original 
 
 ## Latest delivery
 
-- Version: v0.8.3, Agent Claude Code, PR #61 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/61) on top of v0.8.2 PR #59, v0.8.1 PR #57 and v0.8.0 PR #55
-- Main merge: 99d1ef3efc15fdeea6b49ae84f09cac626461645; Vercel status success on that SHA, original public alias.
+- Version: v0.9.0, Agent Claude Code, PR #63 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/63) on top of v0.8.3 PR #61, v0.8.2 PR #59, v0.8.1 PR #57 and v0.8.0 PR #55
+- Main merge: f40dcb26a5d05e915eac8310634f1f39b6b7783c; Vercel status success on that SHA, original public alias.
 - 320 tests/typecheck. Local mock-backend browser check of student and teacher flows; real class database sync confirmed by Joey's test (student records reached the teacher view).
 - Teacher side: https://ai-interactive-experience-engine.vercel.app/teach
 - Class database: Supabase project joey-classroom (free tier); students use code-checked functions, teachers use row-level security. Woosong-buddy's Supabase project was set aside by Joey to free the slot.
-- AI assistant route /api/assist stays disabled; no key added, no real API call made.
+- AI routes /api/assist and /api/explain-grade accept OPENAI_API_KEY or ANTHROPIC_API_KEY; off until Joey sets AIEE_AI_ENABLED and the key in Vercel; no real API call made yet. Class database adds tables custom_topics and explanation_scores (migrations 0003, 0004).
 - Handoff: https://github.com/JoeyAJ/ai-interactive-experience-engine/blob/main/HANDOFF.md
 - Student learning outcomes NOT_RUN. Joey acceptance PENDING. All 7 department topics need faculty confirmation.
 
 ## Version history
 
+- v0.9.0 · Teacher-written topics, explanation scoring with optional AI suggestions, OpenAI-ready AI routes — delivered 2026-12-02, Joey acceptance pending (PR #63)
 - v0.8.3 · Class entry moved to a top-right header button with a waiting-exam badge — delivered 2026-12-02, Joey acceptance pending (PR #61)
 - v0.8.2 · Home layout tidied, waiting exams on the home page, draggable scene/side-panel split — delivered 2026-12-02, Joey acceptance pending (PR #59)
 - v0.8.1 · One class entry on the home page for students (class code + student ID) and teachers (sign-in to the teacher side) — delivered 2026-12-02, Joey acceptance pending (PR #57)
