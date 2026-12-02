@@ -4,7 +4,7 @@ Project: AI_INTERACTIVE_EXPERIENCE_ENGINE
 Status: In Development
 
 ```yaml
-version: v0.8.2
+version: v0.8.3
 current_agent: Claude Code
 agent_model: claude-opus-5-5
 as_of: 2026-12-02
@@ -13,10 +13,11 @@ public_url: https://ai-interactive-experience-engine.vercel.app
 
 ## Current Stage
 
-v0.5 interaction core accepted by Joey and live. v0.8.2 is live on the original site and adds a class layer on top of the v0.7.0 JOEY brand and key-theory cards: a question bank with a pre-quiz, a post-quiz and up to eight seeded number variants per question; class codes with a student-ID lock and cloud sync (Supabase project joey-classroom); a teacher side at /teach with a student list, a knowledge-point mastery map, a learning-gain report, a gradebook CSV export, class topic selection with a share link, and exams built from each student's weak points with formula grading. The home page has one class entry: students join with a class code and student ID, teachers sign in and open the teacher side; waiting exams show there with a start button, and the scene and side panel can be resized by dragging. No AI and no paid API are used. Build continues with Joey review next; student efficacy is unmeasured.
+v0.5 interaction core accepted by Joey and live. v0.8.3 is live on the original site and adds a class layer on top of the v0.7.0 JOEY brand and key-theory cards: a question bank with a pre-quiz, a post-quiz and up to eight seeded number variants per question; class codes with a student-ID lock and cloud sync (Supabase project joey-classroom); a teacher side at /teach with a student list, a knowledge-point mastery map, a learning-gain report, a gradebook CSV export, class topic selection with a share link, and exams built from each student's weak points with formula grading. One class entry sits as a button at the top right of the header: students join with a class code and student ID, teachers sign in and open the teacher side; a badge counts waiting exams, which open from that menu with a start button, and the scene and side panel can be resized by dragging. No AI and no paid API are used. Build continues with Joey review next; student efficacy is unmeasured.
 
 ## Work log
 
+- 2026-12-02T11:22:00+09:00 | Claude Code | completed | v0.8.3 班級入口移到右上角：學生／老師入口改成頁首按鈕，點開選單加入班級或登入，待作答考卷以紅點數字提示並可從選單作答；PR #61 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T11:04:27+09:00 | Claude Code | completed | v0.8.2 首頁排版與考卷入口：加入班級後改成一行狀態列、待作答考卷顯示在首頁並可直接作答、左右視窗可拖拉調整寬度、主題卡片對齊；PR #59 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T10:40:52+09:00 | Claude Code | completed | v0.8.1 首頁共同入口：首頁一張卡片分「我是學生／我是老師」，學生輸入班級代碼與學號加入、老師登入後進老師端；PR #57 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T10:33:00+09:00 | Claude Code | completed | v0.8.0 題庫、班級與考試：前測／後測題庫與隨機數字變化題、班級代碼＋學號鎖定＋雲端同步、老師端 /teach（學生列表、掌握度地圖、學習成效、成績匯出 CSV、班級指定主題與分享連結、依弱點出考卷公式評分）；PR #55 已合併上線，320 tests，Joey 待驗收。
@@ -41,8 +42,8 @@ v0.5 interaction core accepted by Joey and live. v0.8.2 is live on the original 
 
 ## Latest delivery
 
-- Version: v0.8.2, Agent Claude Code, PR #59 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/59) on top of v0.8.1 PR #57 and v0.8.0 PR #55
-- Main merge: b618766defbf98dd3e1b652576023040d61eb46f; Vercel status success on that SHA, original public alias.
+- Version: v0.8.3, Agent Claude Code, PR #61 (https://github.com/JoeyAJ/ai-interactive-experience-engine/pull/61) on top of v0.8.2 PR #59, v0.8.1 PR #57 and v0.8.0 PR #55
+- Main merge: 99d1ef3efc15fdeea6b49ae84f09cac626461645; Vercel status success on that SHA, original public alias.
 - 320 tests/typecheck. Local mock-backend browser check of student and teacher flows; real class database sync confirmed by Joey's test (student records reached the teacher view).
 - Teacher side: https://ai-interactive-experience-engine.vercel.app/teach
 - Class database: Supabase project joey-classroom (free tier); students use code-checked functions, teachers use row-level security. Woosong-buddy's Supabase project was set aside by Joey to free the slot.
@@ -52,6 +53,7 @@ v0.5 interaction core accepted by Joey and live. v0.8.2 is live on the original 
 
 ## Version history
 
+- v0.8.3 · Class entry moved to a top-right header button with a waiting-exam badge — delivered 2026-12-02, Joey acceptance pending (PR #61)
 - v0.8.2 · Home layout tidied, waiting exams on the home page, draggable scene/side-panel split — delivered 2026-12-02, Joey acceptance pending (PR #59)
 - v0.8.1 · One class entry on the home page for students (class code + student ID) and teachers (sign-in to the teacher side) — delivered 2026-12-02, Joey acceptance pending (PR #57)
 - v0.8.0 · Question bank with pre/post quiz and number variants, class codes and student-ID sync, teacher side with mastery map, learning gain, gradebook export, class topics and exams — delivered 2026-12-02, Joey acceptance pending (PR #55)
