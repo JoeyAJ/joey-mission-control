@@ -5,10 +5,11 @@ Status: In Development
 
 ## Recommended Next Step
 
-請 Joey 在 Vercel 設定 AIEE_AI_ENABLED=true、OPENAI_API_KEY、AIEE_AI_PASSCODE 後重新部署，再到原公開網址驗收 v0.9.0–v0.9.2：老師端「我的主題」按「從範例開始」發布一個主題並勾進班級，學生用班級代碼加入後在「你的班級主題」打開它；做任務並寫說明，回老師端「說明題」分頁看說明來源標記（自己寫／參考 AI／貼上）與 AI 內容，試 AI 建議與評分、匯出成績；考試分頁按「看答卷」、學生分頁按「看任務」。v0.8.3 的班級流程（前後測、掌握度、考卷）一併確認。再把 docs/professor-review.md 交給各學系教授確認數值。
+請 Joey 在 Vercel 設定 AIEE_AI_ENABLED=true、OPENAI_API_KEY、AIEE_AI_PASSCODE 後重新部署，再到原公開網址驗收 v0.9.0–v0.9.4：老師端「我的主題」按「從範例開始」發布一個主題並勾進班級，學生用班級代碼加入後在「你的班級主題」打開它；做任務並寫說明，回老師端「說明題」分頁看說明來源標記（自己寫／參考 AI／貼上）與 AI 內容，試 AI 建議與評分、匯出成績；考試分頁按「看答卷」（含 AI 提示、貼上、離開頁面紀錄）、學生分頁按「看任務」；學生端用主題頁上方快捷列走一遍、考試時試 AI 提示。v0.8.3 的班級流程（前後測、掌握度、考卷）一併確認。再把 docs/professor-review.md 交給各學系教授確認數值。
 
 ## Memo
 
+- 2026-12-02 — Joey: build the suspicious-signal logging (paste, leaving the page, time), AI hints that give direction but not answers in exams, show them in the teacher's answer view, and redesign the student layout; merge directly and update MC (v0.9.3 PR #72, v0.9.4 PR #73). The AI key stays Joey's personal test key for now; move to a school-owned key at launch.
 - 2026-12-02 — Joey: teacher must see exam papers and students' challenge tasks, AI hint outside tasks (built and merged as v0.9.2, PR #70); student-side layout is "too many clicks" — revisit after the features settle.
 - 2026-12-02 — Joey asked that the teacher can tell a student's own explanation from AI-helped or pasted text; built and merged as v0.9.1 (PR #68) with Joey's OK.
 - 2026-12-01 — Joey: do not wait for professors; build the remaining majors from public standards and list what faculty should confirm later (v0.6.1, PR #51).
