@@ -5,7 +5,7 @@ Status: In Development
 
 ## Recommended Next Step
 
-請 Joey 用手機到原公開網址驗收 v0.7.0（外觀切換、任一主題的「必懂理論」卡片、韓文用語），並看教學與評量指南；再把 docs/professor-review.md 交給各學系教授確認數值。AI 輔助維持關閉，交給教授時再由 Joey 在 Vercel 設定。
+請 Joey 用手機到原公開網址驗收 v0.8.0：老師端 /teach 建班、勾選班級主題並分享連結，學生用學號加入做前測與後測，回老師端看掌握度、學習成效並匯出成績，試出一份考卷。再把 docs/professor-review.md（含 A/B/C 題目版本）交給各學系教授確認數值。AI 輔助維持關閉。
 
 ## Memo
 
