@@ -13,12 +13,13 @@ Status: In Development
 - 2026-12-01 — Joey asked to build the full learning framework, then to merge, publish to the public URL and update MC/Handoff (v0.6). AI assistant code is in but off; enabling still follows the 2026-10-15 decision.
 - 2026-11-18 — Joey explicitly authorized extending the solar logic/technology to all existing experiences, same-site publication and MC/Handoff/master-record updates; this supersedes the earlier solar-only increment. It does not authorize live/paid AI or a new project.
 
-- Claude API: Joey decided on 2026-10-15 to open the API key only when professors start formal use. Model already chosen: Claude Opus 5.5; AI features behind a passcode; the key is set by Joey in Vercel and never pasted in chat.
+- 2026-12-02 — Joey chose to connect OpenAI (gpt-4.1-mini, also pinned on the OpenAI project). Joey sets the key in Vercel, never in chat; the student AI passcode is separate from the class code. This replaces the 2026-10-15 rule that the AI key waits for professors.
+- 2026-12-02 — Official site page (nexaeon-web /projects/ai-interactive-experience-engine) shows v0.9 per-language screenshots; refresh it whenever the engine's look changes.
 - Every accepted version must be synced to this MC record by the developing Agent (version, state, next step).
 
 ## Blockers
 
-None for current work. AI features wait for the API key (see memo).
+None for current work. AI features turn on once Joey sets the OpenAI key in Vercel and redeploys.
 
 ## Registration source
 

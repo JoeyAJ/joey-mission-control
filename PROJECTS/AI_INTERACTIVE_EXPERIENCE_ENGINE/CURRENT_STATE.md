@@ -17,6 +17,7 @@ v0.5 interaction core accepted by Joey and live. v0.9.0 is live on the original 
 
 ## Work log
 
+- 2026-12-02T13:25:00+09:00 | Claude Code | completed | v0.9.0 後續：說明題分頁的 AI 關閉提示改成「要在 Vercel 設定 AI 金鑰」（PR #65）；Joey 官網的專案頁換成 v0.9 截圖，依網站語言顯示中／韓／英介面，介紹與成果、限制文字同步更新（nexaeon-web PR #81 與 Notion 公開欄位）；HANDOFF 下一步改為 v0.9.0 驗收、OpenAI 設定、教授確認與班級試用（PR #66）。
 - 2026-12-02T12:35:00+09:00 | Claude Code | completed | v0.9.0 老師自建主題與說明題評分：老師端「我的主題」可填數值、公式、任務、必懂觀念與題目並即時預覽，發布後勾進班級；班級新增「說明題」分頁，老師 0–2 分評分，AI 可先給建議、老師採用才算；AI 改成可接 OpenAI，等 Joey 在 Vercel 設定金鑰；PR #63 已合併上線，337 tests，Joey 待驗收。
 - 2026-12-02T11:22:00+09:00 | Claude Code | completed | v0.8.3 班級入口移到右上角：學生／老師入口改成頁首按鈕，點開選單加入班級或登入，待作答考卷以紅點數字提示並可從選單作答；PR #61 已合併上線，320 tests，Joey 待驗收。
 - 2026-12-02T11:04:27+09:00 | Claude Code | completed | v0.8.2 首頁排版與考卷入口：加入班級後改成一行狀態列、待作答考卷顯示在首頁並可直接作答、左右視窗可拖拉調整寬度、主題卡片對齊；PR #59 已合併上線，320 tests，Joey 待驗收。
