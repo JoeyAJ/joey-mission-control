@@ -4,19 +4,20 @@ Project: WOOSONG_3D_CAMPUS
 Status: Pending Development
 
 ```yaml
-version: v1.2
-current_agent: Claude
-agent_model: claude-fable-5-2
-as_of: 2026-11-16
+version: v1.3
+current_agent: Claude Code
+agent_model: claude-opus-5-5
+as_of: 2026-12-03
 public_url: https://joeyaj.github.io/woosong-3d-campus/
 ```
 
 ## Current Stage
 
-Registered in Mission Control. v1 was fixed by Joey as the first version on 2026-11-16; v1.2 (Sol-i view without clipping, refined Sol-i animation and night glow, west gate vehicle entrance, W3 door facing the campus, falling-effects switch) is on the public URL and awaits Joey's review on a real phone.
+v1 was fixed by Joey as the first version on 2026-11-16. v1.3 (2026-12-03, PR #2 merged to main 87a4eb1, on the public URL at Joey's request) builds on v1.2: satellite terrain (Copernicus DEM) with levelled campus platforms, positions of S1–S5 and E6–E11 checked against Kakao Maps, pixel-art Sol-i, liquid-glass UI in Woosong logo colours with the logo, phone layout (bottom sheet, collapsible toolbar, label de-clutter), photos as WebP (page ≈315 KB from ≈850 KB), footer Joey · Personal AI Lab. Build continues after Joey's real-phone review and the admissions team's text check.
 
 ## Work log
 
+- 2026-12-03T15:45:00+09:00 | Claude Code | completed | v1.3 真實地形、Kakao 校正位置、像素風 Sol-i、又松三色液態玻璃介面與手機版、照片拆 WebP；PR #2 合併上線，Joey 待實機驗收，招生團隊待核對譯名
 - 2026-11-16T20:25:00+09:00 | Claude | in_progress | v1.2: Sol-i clearance and camera collision, gait animation, night glow, west gate vehicle entrance, W3 door, effects switch.
 - 2026-11-16T20:20:00+09:00 | Claude | in_progress | Registered in MC; v1.1 awaiting Joey's review.
 - 2026-11-16T20:00:00+09:00 | Claude | in_progress | v1.1: W13 sign corrected from official photo, night lighting fixed, facade styles, Sol-i view in tour and route.

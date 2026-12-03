@@ -5,11 +5,11 @@ Status: Pending Development
 
 ## Recommended Next Step
 
-Joey reviews v1.2 on a real phone (Sol-i view, night glow, west gate, W3 door, effects switch), then picks the next upgrade from docs/PHASE_PLAN.md in the repository.
+Joey 用真手機在公開網址驗收 v1.3（地形與建築位置、像素風 Sol-i、手機底部面板與工具列、深淺色）；招生團隊核對建築簡介與譯名（OSM 的 W2 名稱與官方清單不同）、W14 韓文名、JCFS/05 位置（目前標為近似）。之後從 repo 的 docs/PHASE_PLAN.md 挑下一步。
 
 ## Blockers
 
-None recorded. Real-device behaviour and GPS are unverified.
+None recorded. Real-device behaviour and GPS are unverified; building descriptions still marked as sample text pending the admissions team.
 
 ## Registration source
 
