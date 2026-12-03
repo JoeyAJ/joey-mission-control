@@ -4,7 +4,7 @@ Project: WOOSONG_3D_CAMPUS
 Status: Pending Development
 
 ```yaml
-version: v1.4
+version: v1.5
 current_agent: Claude Code
 agent_model: claude-opus-5-5
 as_of: 2026-12-03
@@ -13,10 +13,11 @@ public_url: https://joeyaj.github.io/woosong-3d-campus/
 
 ## Current Stage
 
-v1 was fixed by Joey as the first version on 2026-11-16. v1.4 (2026-12-03, PR #4 merged to main 33410cf at Joey's request) adds a resizable desktop layout where the info panel scrolls on its own and the 3D view stays put, language from the browser, and tapping Sol-i tells you which campus and building you are near. v1.3 (2026-12-03, PR #2 merged to main 87a4eb1, on the public URL at Joey's request) builds on v1.2: satellite terrain (Copernicus DEM) with levelled campus platforms, positions of S1–S5 and E6–E11 checked against Kakao Maps, pixel-art Sol-i, liquid-glass UI in Woosong logo colours with the logo, phone layout (bottom sheet, collapsible toolbar, label de-clutter), photos as WebP (page ≈315 KB from ≈850 KB), footer Joey · Personal AI Lab. Build continues after Joey's real-phone review and the admissions team's text check.
+v1 was fixed by Joey as the first version on 2026-11-16. v1.5 (2026-12-03, PR #5 merged to main 49bcead at Joey's request) adds Ask Sol-i with keyword answers and green walking directions from your location (walk-with-me mode), night colours that follow the season, and dated holiday scenes (Lunar New Year, Buddha's Birthday, Chuseok, Christmas and more). v1.4 (2026-12-03, PR #4 merged to main 33410cf at Joey's request) adds a resizable desktop layout where the info panel scrolls on its own and the 3D view stays put, language from the browser, and tapping Sol-i tells you which campus and building you are near. v1.3 (2026-12-03, PR #2 merged to main 87a4eb1, on the public URL at Joey's request) builds on v1.2: satellite terrain (Copernicus DEM) with levelled campus platforms, positions of S1–S5 and E6–E11 checked against Kakao Maps, pixel-art Sol-i, liquid-glass UI in Woosong logo colours with the logo, phone layout (bottom sheet, collapsible toolbar, label de-clutter), photos as WebP (page ≈315 KB from ≈850 KB), footer Joey · Personal AI Lab. Build continues after Joey's real-phone review and the admissions team's text check.
 
 ## Work log
 
+- 2026-12-03T16:12:00+09:00 | Claude Code | completed | v1.5 問松松（關鍵字問答、步行導航、陪我走）、夜景依季節、依日期的節日場景；PR #5 合併上線，Joey 待驗收
 - 2026-12-03T15:55:00+09:00 | Claude Code | completed | v1.4 桌機排版可拖曳調寬、資訊欄獨立捲動、語言依瀏覽器、點松松依定位說出所在校區與最近建築；PR #4 合併上線，Joey 待驗收
 - 2026-12-03T15:45:00+09:00 | Claude Code | completed | v1.3 真實地形、Kakao 校正位置、像素風 Sol-i、又松三色液態玻璃介面與手機版、照片拆 WebP；PR #2 合併上線，Joey 待實機驗收，招生團隊待核對譯名
 - 2026-11-16T20:25:00+09:00 | Claude | in_progress | v1.2: Sol-i clearance and camera collision, gait animation, night glow, west gate vehicle entrance, W3 door, effects switch.
